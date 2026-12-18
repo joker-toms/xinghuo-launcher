@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local runtime data
+gnncfg/
+*.log
+
+# Release artifacts
+release/
+*.zip
+*.exe
+
+# Internal / large local docs
+docs/**/*.png
+docs/**/*.jpg
+docs/**/*.zip
+*.xlsx

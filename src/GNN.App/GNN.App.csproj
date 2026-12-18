@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>GNN.App</RootNamespace>
+    <AssemblyName>GNN</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>assets\spark.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="assets\versions.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="assets\sponsor.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\docs\用户协议.txt" LogicalName="GNN.App.Legal.UserAgreement.txt" />
+    <EmbeddedResource Include="..\..\docs\软件许可协议.txt" LogicalName="GNN.App.Legal.SoftwareLicense.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\spark-icon.png" />
+    <Resource Include="assets\spark.ico" />
+    <Resource Include="assets\spark-pickaxe.png" />
+    <Resource Include="assets\spark-hoe.png" />
+    <Resource Include="assets\splash-clang.wav" />
+    <Resource Include="assets\splash-spark.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GNN.Core\GNN.Core.csproj" />
+    <ProjectReference Include="..\GNN.Rules\GNN.Rules.csproj" />
+  </ItemGroup>
+</Project>

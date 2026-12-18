@@ -1,0 +1,118 @@
+星火启动器 GNN 用户协议（中文 / English）
+
+版本 Version：2026-12-18
+适用软件 Software：星火启动器 GNN 0.0.7（Windows 版 / Windows Edition，以下简称“本软件” / “the Software”）
+
+================================================================
+中文版
+================================================================
+
+【重要提示】请您在使用本软件前仔细阅读本协议全部条款，特别是免除或限制责任、知识产权、账号与第三方服务相关条款。您首次启动本软件并勾选“我已阅读并同意”或实际使用本软件，即表示您已阅读、理解并同意受本协议及《星火启动器 GNN 软件许可协议》约束。如您不同意，请勿使用本软件并立即删除。
+
+一、协议范围与接受
+1. 本协议是您与本软件开发者（以下简称“开发者”）之间就使用本软件达成的约定，与《软件许可协议》共同构成完整约定。
+2. 开发者可能因功能调整或法律要求更新本协议。更新后首次启动会再次提示确认；更新后继续使用视为接受更新后的协议。
+
+二、软件性质与权利归属声明
+1. 本软件是独立的第三方 Minecraft 辅助启动与管理工具，不是 Mojang Studios、Microsoft、Xbox 或任何游戏官方出品的产品，与上述公司不存在隶属、代理、合作、赞助或背书关系。
+2. “Minecraft”“Mojang”“Microsoft”“Xbox”及相关名称、图标、商标、游戏内容与著作权归其各自权利人所有。本协议未授予您任何商标或品牌使用许可。
+3. 本软件不包含、不分发 Minecraft 游戏本体、游戏资源文件或任何盗版内容。软件的版本清单、资源检索与下载功能仅指向公开接口或您本地已有目录；您应自行通过合法途径获取并合法使用游戏本体、账户、模组与资源。
+
+三、账户与登录说明
+1. 正版账户登录通过 Microsoft 官方 OAuth 设备码流程完成，授权在微软官方页面进行。本软件不收集、不保存您的账户密码；登录令牌仅保存在本机配置目录，并在 Windows 上按当前用户加密存储。
+2. 离线账户仅用于本机单人或调试场景。您理解并同意：不得利用离线模式或本软件绕过正版验证、规避付费、破解游戏或从事任何违反游戏服务条款及法律法规的行为。
+3. 您应妥善保管自己的设备、账户与存档，因设备丢失、账户泄露、误操作或第三方行为造成的损失由您自行承担。
+
+四、使用规范
+1. 您不得利用本软件从事违反中华人民共和国法律法规、侵害他人合法权益或扰乱网络秩序的行为。
+2. 您不得对本软件进行反向工程、反编译、拆解、篡改、植入恶意代码，或将其用于制作外挂、破解工具、盗版分发等侵权用途。
+3. 您通过本软件检索、下载、安装的模组、整合包、资源与工具由第三方作者提供，其著作权与许可协议归原作者所有。您应遵守对应许可条款，并自行评估来源可信度与安全风险。
+4. 本软件内置的判据库规则、界面设计、图标与文档等知识产权归开发者或相应权利人所有，未经许可不得单独提取、复制、转售或用于商业发布。
+
+五、第三方服务与链接
+1. 本软件为实现登录、版本查询、资源检索与下载等功能，会访问 Microsoft、Xbox Live、Minecraft 服务、Modrinth、CurseForge 及其镜像或其他公共接口。这些服务由第三方独立运营，本软件不控制也不保证其可用性、准确性、合法性或持续性。
+2. 您通过第三方服务获取的任何内容，其版权、许可与使用规则由该第三方决定；因第三方服务中断、条款变化、内容侵权或收费导致的争议与损失，本软件不承担责任。
+3. 您在设置中填写的第三方 API Key 仅保存在本机配置，您应遵守对应平台的开发者条款。
+
+六、数据与隐私
+1. 本软件不设运营服务器，不收集、不上传您的个人信息、账户密码、存档内容或使用行为数据。
+2. 配置、缓存、日志与规则文件均存放在软件同级目录的 gnncfg 等本地目录；您可以随时查看、备份或删除。
+3. 在联网访问第三方服务时，必要的请求信息会按第三方隐私政策由第三方处理，请另行查阅其隐私条款。
+
+七、免责声明
+1. 本软件按“现状”和“现有”基础提供，不保证无错误、不中断、完全安全或满足您的特定需求。游戏版本更新、接口变更或网络环境差异可能导致部分功能不可用。
+2. 您在安装模组、修改配置、使用离线模式或删除文件前应自行备份存档与数据。在法律允许的最大范围内，因使用或无法使用本软件导致的存档损坏、数据丢失、账户处罚或封禁、设备故障及其他直接或间接损失，本软件不承担赔偿责任，但开发者存在故意或重大过失的除外。
+3. 因不可抗力、网络故障、第三方服务调整、系统环境不兼容等非开发者可控原因造成的影响，本软件不承担责任。
+
+八、责任限制
+1. 在法律允许的最大范围内，开发者对本软件所承担的全部责任以您为获取本软件实际支付的费用为限；本软件为免费提供时，不承担金钱赔偿责任。
+2. 本条不排除或限制依法不得排除或限制的责任。
+
+九、协议终止
+如您违反本协议或相关法律法规，开发者有权停止提供支持、拒绝后续更新或要求停止使用。终止后您应立即停止使用并删除本软件的全部副本。
+
+十、法律适用与争议解决
+本协议适用中华人民共和国法律（不含冲突法规则）。因本协议引起的争议，双方应先友好协商；协商不成的，任何一方可向开发者所在地有管辖权的人民法院提起诉讼。
+
+十一、其他
+1. 本协议部分条款被认定无效或不可执行的，不影响其他条款的效力。
+2. 未尽事宜可参照《软件许可协议》及发布渠道说明。
+
+您确认：已阅读并理解上述条款，特别是关于第三方关系声明、离线模式使用规范、第三方服务风险与免责声明的内容。
+
+================================================================
+English Version
+================================================================
+
+[IMPORTANT NOTICE] Please read all terms of this Agreement carefully before using the Software, especially the provisions regarding disclaimers and limitation of liability, intellectual property, accounts, and third-party services. By checking "I have read and agree" on first launch or by using the Software, you acknowledge that you have read, understood, and agreed to be bound by this Agreement and the GNN Spark Launcher Software License Agreement. If you do not agree, do not use the Software and delete it immediately.
+
+1. Scope and Acceptance
+1.1 This Agreement is made between you and the developer of the Software ("the Developer") regarding your use of the Software, and together with the Software License Agreement constitutes the complete agreement.
+1.2 The Developer may update this Agreement due to feature changes or legal requirements. Material updates will be presented for confirmation on the next launch. Continued use after an update constitutes acceptance of the updated Agreement.
+
+2. Nature of the Software and Ownership Notice
+2.1 The Software is an independent third-party utility for managing and launching Minecraft. It is not produced by Mojang Studios, Microsoft, Xbox, or any game publisher, and has no affiliation, agency, partnership, sponsorship, or endorsement relationship with them.
+2.2 "Minecraft", "Mojang", "Microsoft", "Xbox", and related names, icons, trademarks, game content, and copyrights belong to their respective owners. This Agreement grants no trademark or brand license.
+2.3 The Software does not include or distribute Minecraft game files, game assets, or any pirated content. Version manifests, resource search, and download features only point to public interfaces or directories already on your device. You must obtain and use the game, accounts, mods, and resources through lawful means.
+
+3. Accounts and Sign-in
+3.1 Official account sign-in uses Microsoft's official OAuth device-code flow, and authorization is completed on Microsoft's official pages. The Software does not collect or store your password; login tokens are stored only in the local configuration directory and are encrypted per Windows user.
+3.2 Offline accounts are intended only for local single-player use and debugging. You agree not to use offline mode or the Software to bypass genuine verification, evade payment, crack the game, or violate any game terms of service or applicable laws.
+3.3 You are responsible for safeguarding your device, accounts, and saves. Losses caused by device loss, account leakage, misuse, or third-party actions are borne by you.
+
+4. Acceptable Use
+4.1 You must not use the Software to violate PRC laws and regulations, infringe the lawful rights of others, or disrupt network order.
+4.2 You must not reverse engineer, decompile, disassemble, tamper with, or inject malicious code into the Software, or use it to create cheats, cracking tools, or pirated distributions.
+4.3 Mods, modpacks, resources, and tools you search, download, or install through the Software are provided by third-party authors, and their copyrights and licenses belong to those authors. You must comply with their license terms and assess source credibility and security risks yourself.
+4.4 The built-in rules, interface design, icons, and documentation are owned by the Developer or their respective owners. You may not extract, copy, resell, or commercially publish them without permission.
+
+5. Third-Party Services and Links
+5.1 To provide sign-in, version lookup, resource search, and download features, the Software may access Microsoft, Xbox Live, Minecraft services, Modrinth, CurseForge, their mirrors, or other public interfaces. These services are operated independently by third parties; the Software does not control and does not warrant their availability, accuracy, legality, or continuity.
+5.2 Copyright, licensing, and usage rules for content obtained via third-party services are determined by those third parties. The Software is not liable for disputes or losses arising from service interruptions, terms changes, infringing content, or fees.
+5.3 Any third-party API key you enter in Settings is stored only locally. You must comply with the corresponding platform's developer terms.
+
+6. Data and Privacy
+6.1 The Software has no operator-run servers and does not collect or upload your personal information, passwords, save contents, or usage data.
+6.2 Configuration, cache, logs, and rule files are kept in local directories such as gnncfg next to the Software. You may inspect, back up, or delete them at any time.
+6.3 When accessing third-party services online, necessary request data is processed by those third parties under their own privacy policies.
+
+7. Disclaimer
+7.1 The Software is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of being error-free, uninterrupted, fully secure, or fit for your particular needs. Game updates, interface changes, or network conditions may make some features unavailable.
+7.2 Back up your saves and data before installing mods, changing settings, using offline mode, or deleting files. To the maximum extent permitted by law, the Software is not liable for save corruption, data loss, account penalties or bans, device faults, or other direct or indirect losses arising from use or inability to use the Software, except where the Developer acted with intent or gross negligence.
+7.3 The Software is not liable for effects caused by force majeure, network failures, third-party service changes, or incompatible system environments beyond the Developer's control.
+
+8. Limitation of Liability
+8.1 To the maximum extent permitted by law, the Developer's aggregate liability for the Software is limited to the amount you actually paid to obtain it; where the Software is provided free of charge, no monetary liability is assumed.
+8.2 This section does not exclude or limit liability that cannot be excluded or limited under applicable law.
+
+9. Termination
+If you breach this Agreement or applicable law, the Developer may stop providing support, refuse further updates, or require you to stop using the Software. Upon termination you must immediately stop using the Software and delete all copies.
+
+10. Governing Law and Dispute Resolution
+This Agreement is governed by the laws of the People's Republic of China (excluding conflict-of-law rules). Disputes arising from this Agreement should first be resolved through friendly negotiation; failing that, either party may bring a lawsuit before the competent people's court at the Developer's place of residence.
+
+11. Miscellaneous
+11.1 If any provision is held invalid or unenforceable, the validity of the remaining provisions is unaffected.
+11.2 Matters not covered here may be governed by the Software License Agreement and release-channel documentation.
+
+By using the Software, you confirm that you have read and understood the above terms, in particular the third-party relationship notice, offline-mode rules, third-party service risks, and the disclaimer.
