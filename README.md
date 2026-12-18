@@ -51,14 +51,31 @@
 ├─ NOTICE.md
 ├─ README.md
 ├─ src/
-│  ├─ GNN.Core/       启动核心、安装管线、网络、账户与安全
-│  ├─ GNN.Rules/      崩溃诊断规则包与加载校验
+│  ├─ GNN.Core/       启动核心、安装管线、网络、账户与安全（密文见 protected/）
+│  ├─ GNN.Rules/      崩溃诊断规则包与加载校验（密文见 protected/）
 │  └─ GNN.App/        WPF 客户端（ViewModels / Views / Themes / assets）
+├─ protected/         核心源码加密归档 core-source.enc
+├─ tools/             核心源码解密脚本
 ├─ tests/
 │  └─ GNN.Tests/      xUnit 测试
 ├─ installer/         NSIS 安装脚本、签名脚本与公开证书
 └─ docs/              用户协议、软件许可协议与开发文档
 ```
+
+## 核心源码保护
+
+为保护核心知识产权，`src/GNN.Core` 与 `src/GNN.Rules` 的源码**不以明文公开**，而是以加密归档形式存放于：
+
+- `protected/core-source.enc`（AES-256-CBC + PBKDF2-HMAC-SHA256，200,000 次迭代）
+- 解密脚本：`tools/decrypt-core.ps1`（需要联系作者获取解密密码）
+
+公开仓库保留客户端外壳 `src/GNN.App`、测试、安装与签名脚本、协议文档。若需从源码完整构建，请先使用密码解密：
+
+```powershell
+.\tools\decrypt-core.ps1 -Password "<解密密码>"
+```
+
+解密后会在 `src\GNN.Core` 与 `src\GNN.Rules` 还原源码，再执行构建命令。**请勿将解密后的核心源码提交到公开仓库。**
 
 ## 构建
 
